@@ -1,0 +1,14 @@
+# RD Global Ventures
+> Business transformation, AI & automation, SEO/AEO/GEO, software (ERP/CRM), advisory and Dholera SIR real estate consultancy. Serving India, UAE and global clients. Based in Ahmedabad, Gujarat.
+
+## Pages
+- [Home](https://rdglobalventures.com/): overview, services, industries, FAQ
+- [Dholera SIR advisory](https://rdglobalventures.com/dholera-sir/): land advisory and investment assessment
+- [Services](https://rdglobalventures.com/services/): full list of services
+- [Industries](https://rdglobalventures.com/industries/): sectors served
+- [About](https://rdglobalventures.com/about/): company overview
+- [Contact](https://rdglobalventures.com/contact/): book a consultation
+
+## Contact
+- Email: contact@rdglobalventures.com
+- WhatsApp: +91 99988 17831

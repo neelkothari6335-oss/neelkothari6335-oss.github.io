@@ -1,0 +1,20 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:#080C1A;color:#fff}
+.orb{position:absolute;border-radius:9999px;filter:blur(90px);opacity:.35;animation:float 14s ease-in-out infinite}
+@keyframes float{50%{transform:translate(40px,-50px) scale(1.15)}}
+.grad{background:linear-gradient(90deg,#D4AF37,#fff3b0,#D4AF37);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.rd-prose{color:rgba(255,255,255,.75);line-height:1.75}
+.rd-prose h2{font-size:1.75rem;font-weight:700;color:#fff;margin:2rem 0 .75rem}
+.rd-prose h3{font-size:1.2rem;font-weight:600;color:#fff;margin:.5rem 0}
+.rd-prose p{margin:.75rem 0}.rd-prose a{color:#D4AF37}
+.rd-prose .container{max-width:none;padding:0}
+.rd-prose .grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.rd-prose .card{border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,rgba(255,255,255,.08),transparent);border-radius:1rem;padding:1.5rem;transition:.3s}
+.rd-prose .card:hover{border-color:rgba(212,175,55,.6);transform:translateY(-6px)}
+.rd-prose .num{color:#D4AF37;font-family:monospace;margin-bottom:.5rem}
+.rd-prose .notice{border:1px solid rgba(212,175,55,.4);background:rgba(212,175,55,.08);border-radius:1rem;padding:1.25rem;margin-top:1.5rem}
+.rd-prose ul,.rd-prose .list{list-style:disc;padding-left:1.5rem;margin:.75rem 0}
+.rd-prose .split{display:grid;gap:2rem}
